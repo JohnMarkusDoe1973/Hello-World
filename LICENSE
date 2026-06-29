@@ -1,0 +1,108 @@
+# MicroSlop license 1.0.0
+All rights not expressly granted are reserved
+
+## Acceptance
+
+In order to get any license under these terms, you must agree
+to them as both strict obligations and conditions to all
+your licenses.
+
+## Copyright License
+
+The licensor grants you only a limited, personal, non-transferable permission to
+passively view the software for archival purposes.
+This permission does not allow you to run, compile, build, test, 
+benchmark, copy, modify, distribute, publish, host, deploy, mirror, 
+scrape, train on, incorporate, adapt, translate, repackage, sublicense, 
+sell, or otherwise exploit the software.
+No copyright license is granted for any other purpose.
+
+## Patent License
+
+The licensor grants you no patent license.
+
+## Noncommercial Purposes
+
+Noncommercial use is not a permitted purpose.
+
+## Personal Uses
+
+Personal use for research, experiment, testing, study, private entertainment,
+hobby projects, amateur pursuits, or any similar personal use
+is not a permitted purpose, except for passive viewing as expressly
+allowed by these terms.
+
+## Noncommercial Organizations
+
+Use by any charitable organization, educational institution,
+public research organization, public safety or health
+organization, environmental protection organization,
+or government institution is not a permitted purpose.
+
+## Copying or other use
+
+You may not copy, borrow, reuse, repurpose, extract, or adapt any part of the software.
+This includes source code snippets, file layouts, architecture, comments, documentation, 
+names, assets, configuration files, tests, build scripts, 
+implementation details, designs, interfaces, and project structure.
+You may not create forks, mirrors, backups, packages, containers, binaries, ports, patches, 
+translations, adaptations, modifications, rewrites, reimplementations based on the software’s 
+protected expression, or any other derivative work.
+You may not use the software as a starting point, template, reference implementation, 
+compatibility target, or scaffold for another project.
+
+## No Other Rights
+
+These terms do not allow you to sublicense or transfer any of
+your licenses to anyone else, or prevent the licensor from
+granting licenses to anyone else. These terms do not imply any 
+license, covenant, waiver, authorization, or permission not expressly stated.
+
+## Public availability
+
+public availability grants no rights.
+A public repository is not a public grant.
+
+## Violations
+
+If you violate any of these terms, or do anything with the software not 
+expressly permitted by these terms, all permissions granted to you under 
+these terms end automatically and immediately.
+
+After termination, you must stop accessing, viewing, or using the software 
+and delete any copies in your possession or control.
+
+## No Liability
+
+***As far as the law allows, the software comes as is, without
+any warranty or condition, and the licensor will not be liable
+to you for any damages arising out of these terms or the use
+or nature of the software, under any kind of legal claim.***
+
+## Definitions
+
+The **licensor** is the individual or entity offering these
+terms, and the **software** is the software the licensor makes
+available under these terms.
+
+**Passive viewing** means reading or inspecting the software without 
+copying, running, modifying, distributing, analyzing through 
+automated means, incorporating, extracting, or reusing it.
+
+**You** refers to the individual or entity agreeing to these
+terms.
+
+**Your company** is any legal entity, sole proprietorship,
+or other kind of organization that you work for, plus all
+organizations that have control over, are under the control of,
+or are under common control with that organization.  **Control**
+means ownership of substantially all the assets of an entity,
+or the power to direct its management and policies by vote,
+contract, or otherwise.  Control can be direct or indirect.
+
+**Your licenses** are all the licenses granted to you for the
+software under these terms.
+
+**Use** means anything done with the software that would require 
+permission from the licensor under copyright, patent, 
+trademark, contract, or other applicable law.
